@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Use our AI tool to detect potential skin cancer from your images">
+    <title>Skin Cancer Detection Tool - SkinScan AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">SkinScan<span>AI</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="prevention.html">Prevention</a></li>
+                <li><a href="treatments.html">Treatments</a></li>
+                <li><a href="detection.html" class="active cta-btn">Try Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Skin Cancer Detection Tool</h1>
+            <p>Upload or capture an image for AI-powered analysis</p>
+        </section>
+
+        <section class="detection-container">
+            <div class="detection-intro">
+                <h2>How It Works</h2>
+                <p>Our AI-powered tool uses deep learning to analyze images of skin lesions and identify potential signs of skin cancer. Follow these steps:</p>
+                <ol>
+                    <li>Upload an image from your device or take a photo using your camera</li>
+                    <li>Wait for our AI model to analyze the image</li>
+                    <li>Review the results and recommendations</li>
+                </ol>
+                <div class="disclaimer">
+                    <p><strong>Important:</strong> This tool is for educational purposes only and should not replace professional medical advice. Always consult a healthcare provider for proper diagnosis.</p>
+                </div>
+            </div>
+
+            <div class="detection-tool">
+                <div class="upload-container">
+                    <h3>Upload or Capture Image</h3>
+                    <div class="upload-options">
+                        <button id="gallery-btn" class="btn secondary-btn">
+                            <i class="fas fa-image"></i> Choose from Gallery
+                        </button>
+                        <button id="camera-btn" class="btn secondary-btn">
+                            <i class="fas fa-camera"></i> Take a Photo
+                        </button>
+                        <input type="file" id="image-upload" accept="image/*" hidden>
+                        <input type="file" id="camera-upload" accept="image/*" capture="camera" hidden>
+                    </div>
+                    
+                    <div class="image-preview-container" id="preview-container" style="display: none;">
+                        <h3>Image Preview</h3>
+                        <div class="image-preview">
+                            <img id="preview-image" src="#" alt="Preview of uploaded skin image">
+                        </div>
+                        <div class="preview-actions">
+                            <button id="analyze-btn" class="btn primary-btn">
+                                <i class="fas fa-search"></i> Analyze Image
+                            </button>
+                            <button id="reset-btn" class="btn secondary-btn">
+                                <i class="fas fa-redo"></i> Upload New Image
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="loading-container" id="loading-container" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Analyzing image... Please wait</p>
+                </div>
+
+                <div class="results-container" id="results-container" style="display: none;">
+                    <h3>Analysis Results</h3>
+                    <div class="result-card" id="result-card">
+                        <div class="result-icon" id="result-icon">
+                            <!-- Icon will be inserted by JavaScript -->
+                        </div>
+                        <div class="result-text">
+                            <h4 id="result-heading"><!-- Result heading will be inserted by JavaScript --></h4>
+                            <p id="result-description"><!-- Result description will be inserted by JavaScript --></p>
+                        </div>
+                    </div>
+
+                    <div class="confidence-meter">
+                        <h4>Confidence Level</h4>
+                        <div class="meter-container">
+                            <div class="meter-bar">
+                                <div class="meter-fill" id="confidence-meter"></div>
+                            </div>
+                            <div class="meter-percentage" id="confidence-percentage">0%</div>
+                        </div>
+                    </div>
+
+                    <div class="result-disclaimer">
+                        <p><strong>Remember:</strong> This is not a medical diagnosis. The AI provides an assessment based on visual patterns it has learned. For any concerns, please consult a healthcare professional.</p>
+                    </div>
+
+                    <div class="result-actions">
+                        <button id="new-analysis-btn" class="btn primary-btn">Analyze Another Image</button>
+                        <a href="prevention.html" class="btn secondary-btn">Learn About Prevention</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="detection-tips">
+            <h2>Tips for Better Results</h2>
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <div class="tip-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="tip-content">
+                        <h3>Good Lighting</h3>
+                        <p>Take photos in bright, natural light to ensure the image is clear and colors are accurate.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <div class="tip-content">
+                        <h3>Close-up View</h3>
+                        <p>Capture a close-up image of the skin lesion, ensuring it's in focus and fills a good portion of the frame.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">
+                        <i class="fas fa-ruler"></i>
+                    </div>
+                    <div class="tip-content">
+                        <h3>Include Scale Reference</h3>
+                        <p>If possible, include a small ruler or coin near the lesion to provide size context.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <div class="tip-content">
+                        <h3>Clean Area</h3>
+                        <p>Ensure the area is clean and free from hair, makeup, or other obstructions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Regular Checks Save Lives</h2>
+                <p>Remember to perform regular self-examinations and consult a healthcare professional for any concerns.</p>
+                <a href="prevention.html" class="btn primary-btn">Learn About Prevention</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>SkinScan<span>AI</span></h3>
+                <p>Using artificial intelligence to help detect skin cancer early.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="prevention.html">Prevention</a></li>
+                    <li><a href="treatments.html">Treatments</a></li>
+                    <li><a href="detection.html">Detection Tool</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 SkinScanAI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- TensorFlow.js and TFLite libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.18.0/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-tflite@0.0.1-alpha.8/dist/tf-tflite.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/detection.js"></script>
+</body>
+</html>

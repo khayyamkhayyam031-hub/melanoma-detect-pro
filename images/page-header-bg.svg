@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2980b9" />
+      <stop offset="100%" stop-color="#2c3e50" />
+    </linearGradient>
+    <pattern id="pattern-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="2" fill="rgba(255, 255, 255, 0.1)" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg-gradient)" />
+  <rect width="1200" height="300" fill="url(#pattern-dots)" />
+  
+  <!-- Abstract medical/tech elements -->
+  <g opacity="0.3">
+    <path d="M100,150 L200,100 L300,150 L400,100 L500,150 L600,100 L700,150 L800,100 L900,150 L1000,100 L1100,150" 
+          stroke="white" stroke-width="2" fill="none" />
+  </g>
+  
+  <!-- Digital elements -->
+  <g opacity="0.2">
+    <rect x="50" y="50" width="20" height="20" fill="white" />
+    <rect x="1130" y="50" width="20" height="20" fill="white" />
+    <rect x="50" y="230" width="20" height="20" fill="white" />
+    <rect x="1130" y="230" width="20" height="20" fill="white" />
+  </g>
+</svg>

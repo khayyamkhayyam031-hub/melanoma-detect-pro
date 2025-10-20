@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f7fa" />
+      <stop offset="100%" stop-color="#e5e9f2" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg-gradient)" />
+  
+  <!-- Medical professionals illustration -->
+  <g transform="translate(150, 100)">
+    <!-- Doctor figure 1 -->
+    <circle cx="100" cy="80" r="50" fill="#3498db" />
+    <rect x="75" y="130" width="50" height="100" fill="#3498db" />
+    <rect x="75" y="230" width="20" height="70" fill="#2c3e50" />
+    <rect x="105" y="230" width="20" height="70" fill="#2c3e50" />
+    
+    <!-- Doctor figure 2 -->
+    <circle cx="250" cy="80" r="50" fill="#2980b9" />
+    <rect x="225" y="130" width="50" height="100" fill="#2980b9" />
+    <rect x="225" y="230" width="20" height="70" fill="#2c3e50" />
+    <rect x="255" y="230" width="20" height="70" fill="#2c3e50" />
+    
+    <!-- Medical symbols -->
+    <circle cx="175" cy="50" r="30" fill="white" stroke="#e74c3c" stroke-width="5" />
+    <rect x="170" y="25" width="10" height="50" fill="#e74c3c" />
+    <rect x="150" y="45" width="50" height="10" fill="#e74c3c" />
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="50" viewBox="0 0 200 50">
+  <defs>
+    <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3498db" />
+      <stop offset="100%" stop-color="#2980b9" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Logo Icon -->
+  <g transform="translate(25, 25)">
+    <circle cx="0" cy="0" r="20" fill="url(#logo-gradient)" />
+    <path d="M0,-10 C-5,-10 -9,-6 -9,-1 C-9,4 -5,8 0,8 C5,8 9,4 9,-1 C9,-6 5,-10 0,-10 Z M0,5 C-3.3,5 -6,2.3 -6,-1 C-6,-4.3 -3.3,-7 0,-7 C3.3,-7 6,-4.3 6,-1 C6,2.3 3.3,5 0,5 Z" fill="white" />
+    <circle cx="0" cy="-1" r="3" fill="white" />
+    
+    <!-- Scan lines -->
+    <line x1="-15" y1="0" x2="15" y2="0" stroke="white" stroke-width="1" opacity="0.5" />
+    <line x1="0" y1="-15" x2="0" y2="15" stroke="white" stroke-width="1" opacity="0.5" />
+  </g>
+  
+  <!-- Text -->
+  <text x="55" y="30" font-family="Arial" font-weight="bold" font-size="20" fill="#2c3e50">SkinScan</text>
+  <text x="145" y="30" font-family="Arial" font-weight="bold" font-size="20" fill="#3498db">AI</text>
+</svg>
